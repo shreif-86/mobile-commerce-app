@@ -1,25 +1,16 @@
 {
   "expo": {
-    "name": "mobile-commerce-app",
+    "name": "Mobile Commerce",
     "slug": "mobile-commerce-app",
+    "scheme": "mobilecommerce",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      ["expo-camera", { "cameraPermission": "Allow camera access to scan product barcodes." }],
+      ["expo-location", { "locationWhenInUsePermission": "Allow location access to find nearby store branches." }],
+      ["expo-image-picker", { "photosPermission": "Allow photo access to upload a profile avatar." }]
+    ]
   }
 }
